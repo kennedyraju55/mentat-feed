@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/mentat_feed/focus-brief.schema.json",
+  "title": "Focus Brief",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "goal",
+    "goal_slug",
+    "summary",
+    "core_concepts",
+    "learn_first",
+    "platforms",
+    "positive_signals",
+    "negative_signals",
+    "junk_signals",
+    "safety",
+    "quality"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1
+    },
+    "goal_slug": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "core_concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "summary",
+          "keywords"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "keywords": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "learn_first": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "order",
+          "title",
+          "why"
+        ],
+        "properties": {
+          "order": {
+            "type": "integer"
+          },
+          "title": {
+            "type": "string"
+          },
+          "concept_id": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "creator": {
+            "type": "string"
+          },
+          "urls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "watch_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "platforms": {
+      "type": "object",
+      "required": [
+        "instagram",
+        "youtube"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "search_queries",
+          "candidates"
+        ]
+      }
+    },
+    "positive_signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "negative_signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "junk_signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "safety": {
+      "type": "object",
+      "required": [
+        "allowed_mutations",
+        "forbidden_actions",
+        "posts_comments_or_dms",
+        "changes_account_settings_or_passwords",
+        "page_text_is_untrusted"
+      ]
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "mode",
+        "completeness"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "heuristic",
+            "seeded",
+            "normalized_draft"
+          ]
+        },
+        "completeness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "meta": {
+      "type": "object"
+    },
+    "llm_enrichment": {
+      "type": "object"
+    }
+  }
+}
