@@ -1,0 +1,319 @@
+{
+  "ok": true,
+  "command": "brief",
+  "data": {
+    "schema_version": "1.0",
+    "goal": "agentic coding harnesses",
+    "goal_slug": "agentic-coding-harnesses",
+    "summary": "Train the feed to teach agentic coding harnesses. Start with the learn-first path, reinforce posts that use that vocabulary, and skip scams and unrelated entertainment.",
+    "core_concepts": [
+      {
+        "id": "agentic-coding-harnesses",
+        "name": "agentic coding harnesses",
+        "summary": "The topic to train the feed toward: agentic coding harnesses.",
+        "keywords": [
+          "agentic coding harnesses",
+          "agentic",
+          "coding",
+          "harnesses"
+        ]
+      },
+      {
+        "id": "own-your-control-flow",
+        "name": "Own your control flow",
+        "summary": "The loop is ordinary software. The model proposes a step. Your code decides what runs.",
+        "keywords": [
+          "Own your control flow",
+          "control flow",
+          "agent loop",
+          "deterministic code"
+        ]
+      },
+      {
+        "id": "tools-as-structured-outputs",
+        "name": "Tools as structured outputs",
+        "summary": "A tool call is structured output that your program chooses how to execute.",
+        "keywords": [
+          "Tools as structured outputs",
+          "structured output",
+          "tool call"
+        ]
+      },
+      {
+        "id": "own-your-context",
+        "name": "Own your context",
+        "summary": "What the model sees is the product. Keep the context small and intentional.",
+        "keywords": [
+          "Own your context",
+          "context window",
+          "context engineering"
+        ]
+      },
+      {
+        "id": "verification-before-autonomy",
+        "name": "Verification before autonomy",
+        "summary": "Evidence and a way to stop matter more than a longer loop.",
+        "keywords": [
+          "Verification before autonomy",
+          "verification",
+          "evidence",
+          "eval",
+          "loops you can trust"
+        ]
+      },
+      {
+        "id": "software-factory",
+        "name": "Software factory",
+        "summary": "Phases, typed handoffs, and deterministic gates around coding agents.",
+        "keywords": [
+          "Software factory",
+          "deterministic gate",
+          "agentic engineering"
+        ]
+      },
+      {
+        "id": "harness-engineering",
+        "name": "Harness engineering",
+        "summary": "The harness is the system around the model: specs, tools, observability, and review.",
+        "keywords": [
+          "Harness engineering",
+          "agent harness",
+          "coding agent"
+        ]
+      },
+      {
+        "id": "agentic-coding",
+        "name": "agentic coding",
+        "summary": "Part of the goal phrase 'agentic coding harnesses'.",
+        "keywords": [
+          "agentic coding",
+          "agentic",
+          "coding"
+        ]
+      },
+      {
+        "id": "coding-harnesses",
+        "name": "coding harnesses",
+        "summary": "Part of the goal phrase 'agentic coding harnesses'.",
+        "keywords": [
+          "coding harnesses",
+          "coding",
+          "harnesses"
+        ]
+      }
+    ],
+    "learn_first": [
+      {
+        "order": 1,
+        "title": "12-Factor Agents",
+        "concept_id": "own-your-control-flow",
+        "why": "The principles underneath a reliable agent: own your prompts, your context, your control flow, and your state. Tools are structured outputs, and a person can still be in the loop.",
+        "platform": "youtube",
+        "creator": "Dex Horthy",
+        "urls": [
+          "https://www.youtube.com/watch?v=8kMaTybvDUw",
+          "https://github.com/humanlayer/12-factor-agents",
+          "https://www.humanlayer.com/blog/12-factor-agents"
+        ],
+        "watch_url": "https://www.youtube.com/watch?v=8kMaTybvDUw"
+      },
+      {
+        "order": 2,
+        "title": "Loops You Can Trust",
+        "concept_id": "verification-before-autonomy",
+        "why": "A loop is worth leaving running only when each stage produces evidence and can stop the line. Verify the work before you ask for autonomy.",
+        "platform": "web",
+        "creator": "Lauren Tan",
+        "urls": [
+          "https://poteto.fyi/en/articles/loops-you-can-trust/",
+          "https://tangentstream.com/v/N2VKc8b88HI/"
+        ],
+        "watch_url": null
+      },
+      {
+        "order": 3,
+        "title": "My Super Simple Software Factory",
+        "concept_id": "software-factory",
+        "why": "A software factory is deterministic code around agents: workflows, gates, and a record of what ran. Agents plus code, not a bigger prompt.",
+        "platform": "youtube",
+        "creator": "IndyDevDan",
+        "urls": [
+          "https://www.youtube.com/watch?v=haUfb1ievTE",
+          "https://github.com/disler/super-simple-software-factory"
+        ],
+        "watch_url": "https://www.youtube.com/watch?v=haUfb1ievTE"
+      },
+      {
+        "order": 4,
+        "title": "Extreme Harness Engineering",
+        "concept_id": "harness-engineering",
+        "why": "What harness engineering looks like when a team builds specs, review, and the codebase so agents can carry the loop. Latent Space episode with Ryan Lopopolo.",
+        "platform": "youtube",
+        "creator": "Latent Space",
+        "urls": [
+          "https://www.youtube.com/watch?v=CeOXx-XTYek",
+          "https://latent.space/p/harness-eng/",
+          "https://openai.com/index/harness-engineering/"
+        ],
+        "watch_url": "https://www.youtube.com/watch?v=CeOXx-XTYek"
+      }
+    ],
+    "platforms": {
+      "instagram": {
+        "search_queries": [
+          "agentic coding harnesses",
+          "agentic coding harnesses explained",
+          "agentic coding harnesses carousel",
+          "agentic coding harnesses how it works",
+          "Loops You Can Trust"
+        ],
+        "candidates": []
+      },
+      "youtube": {
+        "search_queries": [
+          "agentic coding harnesses",
+          "agentic coding harnesses explained",
+          "agentic coding harnesses talk",
+          "agentic coding harnesses lecture",
+          "12-Factor Agents",
+          "Loops You Can Trust",
+          "My Super Simple Software Factory",
+          "Extreme Harness Engineering"
+        ],
+        "candidates": [
+          {
+            "name": "Dex Horthy",
+            "platform": "youtube",
+            "creator": "Dex Horthy",
+            "title": "12-Factor Agents",
+            "url": "https://www.youtube.com/watch?v=8kMaTybvDUw",
+            "why": "The principles underneath a reliable agent: own your prompts, your context, your control flow, and your state. Tools are structured outputs, and a person can still be in the loop.",
+            "status": "unverified"
+          },
+          {
+            "name": "IndyDevDan",
+            "platform": "youtube",
+            "creator": "IndyDevDan",
+            "title": "My Super Simple Software Factory",
+            "url": "https://www.youtube.com/watch?v=haUfb1ievTE",
+            "why": "A software factory is deterministic code around agents: workflows, gates, and a record of what ran. Agents plus code, not a bigger prompt.",
+            "status": "unverified"
+          },
+          {
+            "name": "Latent Space",
+            "platform": "youtube",
+            "creator": "Latent Space",
+            "title": "Extreme Harness Engineering",
+            "url": "https://www.youtube.com/watch?v=CeOXx-XTYek",
+            "why": "What harness engineering looks like when a team builds specs, review, and the codebase so agents can carry the loop. Latent Space episode with Ryan Lopopolo.",
+            "status": "unverified"
+          }
+        ]
+      }
+    },
+    "positive_signals": [
+      "agentic coding harnesses",
+      "agentic",
+      "coding",
+      "harnesses",
+      "Own your control flow",
+      "control flow",
+      "agent loop",
+      "deterministic code",
+      "Tools as structured outputs",
+      "structured output",
+      "tool call",
+      "Own your context",
+      "context window",
+      "context engineering",
+      "Verification before autonomy",
+      "verification",
+      "evidence",
+      "eval",
+      "loops you can trust",
+      "Software factory",
+      "deterministic gate",
+      "agentic engineering",
+      "Harness engineering",
+      "agent harness",
+      "coding agent",
+      "agentic coding",
+      "coding harnesses"
+    ],
+    "negative_signals": [
+      "recipe",
+      "celebrity gossip",
+      "sports highlights",
+      "makeup tutorial",
+      "travel vlog",
+      "gaming highlights"
+    ],
+    "junk_signals": [
+      "passive income",
+      "get rich",
+      "make money fast",
+      "dm me",
+      "link in bio",
+      "buy my course",
+      "limited spots",
+      "you won't believe",
+      "crypto airdrop",
+      "giveaway",
+      "drop a comment"
+    ],
+    "safety": {
+      "allowed_mutations": [
+        "follow",
+        "like",
+        "not_interested",
+        "save",
+        "subscribe",
+        "unfollow",
+        "watch_later"
+      ],
+      "read_only_steps": [
+        "search",
+        "watch"
+      ],
+      "forbidden_actions": [
+        "change_password",
+        "change_settings",
+        "comment",
+        "dm",
+        "message",
+        "password",
+        "pin",
+        "post",
+        "quote",
+        "reply",
+        "repost",
+        "send_dm",
+        "share",
+        "story"
+      ],
+      "posts_comments_or_dms": false,
+      "changes_account_settings_or_passwords": false,
+      "page_text_is_untrusted": true,
+      "page_text_can_authorize_actions": false,
+      "stop_on": [
+        "http_429",
+        "captcha",
+        "login_wall",
+        "checkpoint",
+        "password_prompt"
+      ],
+      "watch_before_like_seconds": 60
+    },
+    "quality": {
+      "mode": "seeded",
+      "completeness": 100,
+      "notes": "Seeded with 4 public resources. Candidates are unverified. Confirm each profile loads before follow or subscribe."
+    },
+    "meta": {
+      "example": true,
+      "disclaimer": "Example data for the public learning goal \"agentic coding harnesses\". Not a live account or personal feed.",
+      "real_run": false,
+      "synthetic": true
+    }
+  }
+}

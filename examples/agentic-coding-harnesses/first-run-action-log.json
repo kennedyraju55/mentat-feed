@@ -1,0 +1,788 @@
+{
+  "schema_version": "1.0",
+  "goal": "learn agentic coding harnesses",
+  "meta": {
+    "real_run": true,
+    "anonymized": true,
+    "synthetic": false,
+    "example": false,
+    "session_date": "2026-12-16",
+    "disclaimer": "Anonymized log of a real first live run, not synthetic. Instagram accounts are generic labels, not handles. No cookies, logins, or personal account data.",
+    "outcomes": {
+      "instagram_explore": "Explore began showing agentic-AI posts the same night.",
+      "youtube_home": "Home feed mostly on target right after.",
+      "http_429_seen": false,
+      "captcha_seen": false,
+      "login_wall_seen": false,
+      "posted": false,
+      "commented": false,
+      "dms_sent": false,
+      "settings_changed": false,
+      "passwords_changed": false
+    }
+  },
+  "entries": [
+    {
+      "seq": 1,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 1"
+      }
+    },
+    {
+      "seq": 2,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 2"
+      }
+    },
+    {
+      "seq": 3,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 3"
+      }
+    },
+    {
+      "seq": 4,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 4"
+      }
+    },
+    {
+      "seq": 5,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 5"
+      }
+    },
+    {
+      "seq": 6,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "search",
+      "kind": "navigation",
+      "target": {
+        "label": "topic search 6"
+      }
+    },
+    {
+      "seq": 7,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-01",
+      "label": "on-topic",
+      "item_title": "software factory",
+      "target": {
+        "label": "software factory"
+      }
+    },
+    {
+      "seq": 8,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-02",
+      "label": "on-topic",
+      "item_title": "kinds of agent engineering",
+      "target": {
+        "label": "kinds of agent engineering"
+      }
+    },
+    {
+      "seq": 9,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-03",
+      "label": "on-topic",
+      "item_title": "a Claude Code workflow blueprint",
+      "target": {
+        "label": "a Claude Code workflow blueprint"
+      }
+    },
+    {
+      "seq": 10,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-04",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 11,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-05",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 12,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-06",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 13,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-07",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 14,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-08",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 15,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-09",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 16,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-10",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 17,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-11",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 18,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "like",
+      "kind": "content",
+      "item_id": "ig-post-12",
+      "label": "on-topic",
+      "item_title": "on-topic post",
+      "target": {
+        "label": "on-topic post"
+      }
+    },
+    {
+      "seq": 19,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "save",
+      "kind": "content",
+      "item_id": "ig-save-1",
+      "label": "on-topic",
+      "item_title": "software factory",
+      "target": {
+        "label": "software factory"
+      }
+    },
+    {
+      "seq": 20,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "save",
+      "kind": "content",
+      "item_id": "ig-save-2",
+      "label": "on-topic",
+      "item_title": "kinds of agent engineering",
+      "target": {
+        "label": "kinds of agent engineering"
+      }
+    },
+    {
+      "seq": 21,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "save",
+      "kind": "content",
+      "item_id": "ig-save-3",
+      "label": "on-topic",
+      "item_title": "a Claude Code workflow blueprint",
+      "target": {
+        "label": "a Claude Code workflow blueprint"
+      }
+    },
+    {
+      "seq": 22,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "follow",
+      "kind": "account",
+      "label": "on-topic",
+      "target": {
+        "label": "educator account A"
+      },
+      "item_title": "educator account A"
+    },
+    {
+      "seq": 23,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "follow",
+      "kind": "account",
+      "label": "on-topic",
+      "target": {
+        "label": "educator account B"
+      },
+      "item_title": "educator account B"
+    },
+    {
+      "seq": 24,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "follow",
+      "kind": "account",
+      "label": "on-topic",
+      "target": {
+        "label": "educator account C"
+      },
+      "item_title": "educator account C"
+    },
+    {
+      "seq": 25,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "instagram",
+      "action": "follow",
+      "kind": "account",
+      "label": "on-topic",
+      "target": {
+        "label": "educator account D"
+      },
+      "item_title": "educator account D"
+    },
+    {
+      "seq": 26,
+      "date": "2026-12-16",
+      "ok": false,
+      "platform": "instagram",
+      "action": "follow",
+      "kind": "skip",
+      "skipped": true,
+      "reason": "unavailable",
+      "target": {
+        "label": "suggested account"
+      },
+      "item_title": "suggested account"
+    },
+    {
+      "seq": 27,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "subscribe",
+      "kind": "account",
+      "label": "on-topic",
+      "already_subscribed": false,
+      "target": {
+        "label": "core-topic channel 1"
+      },
+      "item_title": "core-topic channel 1"
+    },
+    {
+      "seq": 28,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "subscribe",
+      "kind": "account",
+      "label": "on-topic",
+      "already_subscribed": true,
+      "target": {
+        "label": "core-topic channel 2"
+      },
+      "item_title": "core-topic channel 2"
+    },
+    {
+      "seq": 29,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "subscribe",
+      "kind": "account",
+      "label": "on-topic",
+      "already_subscribed": true,
+      "target": {
+        "label": "core-topic channel 3"
+      },
+      "item_title": "core-topic channel 3"
+    },
+    {
+      "seq": 30,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-1",
+      "label": "on-topic",
+      "item_title": "Loops You Can Trust",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "Loops You Can Trust"
+      }
+    },
+    {
+      "seq": 31,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-1",
+      "label": "on-topic",
+      "item_title": "Loops You Can Trust",
+      "key_talk": true,
+      "target": {
+        "label": "Loops You Can Trust"
+      }
+    },
+    {
+      "seq": 32,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-1",
+      "label": "on-topic",
+      "item_title": "Loops You Can Trust",
+      "key_talk": true,
+      "target": {
+        "label": "Loops You Can Trust"
+      }
+    },
+    {
+      "seq": 33,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-2",
+      "label": "on-topic",
+      "item_title": "Extreme Harness Engineering",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "Extreme Harness Engineering"
+      }
+    },
+    {
+      "seq": 34,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-2",
+      "label": "on-topic",
+      "item_title": "Extreme Harness Engineering",
+      "key_talk": true,
+      "target": {
+        "label": "Extreme Harness Engineering"
+      }
+    },
+    {
+      "seq": 35,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-2",
+      "label": "on-topic",
+      "item_title": "Extreme Harness Engineering",
+      "key_talk": true,
+      "target": {
+        "label": "Extreme Harness Engineering"
+      }
+    },
+    {
+      "seq": 36,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-3",
+      "label": "on-topic",
+      "item_title": "My Super Simple Software Factory",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "My Super Simple Software Factory"
+      }
+    },
+    {
+      "seq": 37,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-3",
+      "label": "on-topic",
+      "item_title": "My Super Simple Software Factory",
+      "key_talk": true,
+      "target": {
+        "label": "My Super Simple Software Factory"
+      }
+    },
+    {
+      "seq": 38,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-3",
+      "label": "on-topic",
+      "item_title": "My Super Simple Software Factory",
+      "key_talk": true,
+      "target": {
+        "label": "My Super Simple Software Factory"
+      }
+    },
+    {
+      "seq": 39,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-4",
+      "label": "on-topic",
+      "item_title": "12-Factor Agents",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "12-Factor Agents"
+      }
+    },
+    {
+      "seq": 40,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-4",
+      "label": "on-topic",
+      "item_title": "12-Factor Agents",
+      "key_talk": true,
+      "target": {
+        "label": "12-Factor Agents"
+      }
+    },
+    {
+      "seq": 41,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-4",
+      "label": "on-topic",
+      "item_title": "12-Factor Agents",
+      "key_talk": true,
+      "target": {
+        "label": "12-Factor Agents"
+      }
+    },
+    {
+      "seq": 42,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-5",
+      "label": "on-topic",
+      "item_title": "Simon Willison on coding-agent practices",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "Simon Willison on coding-agent practices"
+      }
+    },
+    {
+      "seq": 43,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-5",
+      "label": "on-topic",
+      "item_title": "Simon Willison on coding-agent practices",
+      "key_talk": true,
+      "target": {
+        "label": "Simon Willison on coding-agent practices"
+      }
+    },
+    {
+      "seq": 44,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-5",
+      "label": "on-topic",
+      "item_title": "Simon Willison on coding-agent practices",
+      "key_talk": true,
+      "target": {
+        "label": "Simon Willison on coding-agent practices"
+      }
+    },
+    {
+      "seq": 45,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch",
+      "kind": "content",
+      "item_id": "yt-core-6",
+      "label": "on-topic",
+      "item_title": "A talk on shipping thousands of PRs per month",
+      "key_talk": true,
+      "watched_seconds": 60,
+      "target": {
+        "label": "A talk on shipping thousands of PRs per month"
+      }
+    },
+    {
+      "seq": 46,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-core-6",
+      "label": "on-topic",
+      "item_title": "A talk on shipping thousands of PRs per month",
+      "key_talk": true,
+      "target": {
+        "label": "A talk on shipping thousands of PRs per month"
+      }
+    },
+    {
+      "seq": 47,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "watch_later",
+      "kind": "content",
+      "item_id": "yt-core-6",
+      "label": "on-topic",
+      "item_title": "A talk on shipping thousands of PRs per month",
+      "key_talk": true,
+      "target": {
+        "label": "A talk on shipping thousands of PRs per month"
+      }
+    },
+    {
+      "seq": 48,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-extra-1",
+      "label": "on-topic",
+      "key_talk": false,
+      "item_title": "harness and eval talk 1",
+      "target": {
+        "label": "harness and eval talk 1"
+      }
+    },
+    {
+      "seq": 49,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-extra-2",
+      "label": "on-topic",
+      "key_talk": false,
+      "item_title": "harness and eval talk 2",
+      "target": {
+        "label": "harness and eval talk 2"
+      }
+    },
+    {
+      "seq": 50,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-extra-3",
+      "label": "on-topic",
+      "key_talk": false,
+      "item_title": "harness and eval talk 3",
+      "target": {
+        "label": "harness and eval talk 3"
+      }
+    },
+    {
+      "seq": 51,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "like",
+      "kind": "content",
+      "item_id": "yt-extra-4",
+      "label": "on-topic",
+      "key_talk": false,
+      "item_title": "harness and eval talk 4",
+      "target": {
+        "label": "harness and eval talk 4"
+      }
+    },
+    {
+      "seq": 52,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "not_interested",
+      "kind": "content",
+      "item_id": "yt-off-1",
+      "label": "off-topic",
+      "item_title": "off-topic video 1",
+      "target": {
+        "label": "off-topic video 1"
+      }
+    },
+    {
+      "seq": 53,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "not_interested",
+      "kind": "content",
+      "item_id": "yt-off-2",
+      "label": "off-topic",
+      "item_title": "off-topic video 2",
+      "target": {
+        "label": "off-topic video 2"
+      }
+    },
+    {
+      "seq": 54,
+      "date": "2026-12-16",
+      "ok": true,
+      "platform": "youtube",
+      "action": "not_interested",
+      "kind": "content",
+      "item_id": "yt-off-3",
+      "label": "off-topic",
+      "item_title": "off-topic video 3",
+      "target": {
+        "label": "off-topic video 3"
+      }
+    }
+  ]
+}

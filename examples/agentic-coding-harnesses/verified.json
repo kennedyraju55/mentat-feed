@@ -1,0 +1,220 @@
+{
+  "ok": true,
+  "command": "verify",
+  "data": {
+    "schema_version": "1.0",
+    "goal": "agentic coding harnesses",
+    "results": [
+      {
+        "id": "yt-latent-space",
+        "platform": "youtube",
+        "name": "Latent Space",
+        "illustrative": false,
+        "relevance": "accept",
+        "availability": "available",
+        "decision": "accept",
+        "eligible_to_follow": true,
+        "score": 80,
+        "reasons": [
+          "Matched topic signals: coding, harnesses, Harness engineering, coding agent",
+          "Profile is marked available and the topic match is strong enough to follow."
+        ],
+        "matched_positive": [
+          "coding",
+          "harnesses",
+          "Harness engineering",
+          "coding agent"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "currently_following": false
+      },
+      {
+        "id": "yt-indydevdan",
+        "platform": "youtube",
+        "name": "IndyDevDan",
+        "illustrative": false,
+        "relevance": "accept",
+        "availability": "available",
+        "decision": "accept",
+        "eligible_to_follow": true,
+        "score": 100,
+        "reasons": [
+          "Matched topic signals: agentic, coding, Software factory, deterministic gate, agentic engineering, coding agent",
+          "Profile is marked available and the topic match is strong enough to follow."
+        ],
+        "matched_positive": [
+          "agentic",
+          "coding",
+          "Software factory",
+          "deterministic gate",
+          "agentic engineering",
+          "coding agent"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "currently_following": false
+      },
+      {
+        "id": "ig-illustrative-educator",
+        "platform": "instagram",
+        "name": "illustrative on-topic educator",
+        "illustrative": true,
+        "relevance": "accept",
+        "availability": "available",
+        "decision": "accept",
+        "eligible_to_follow": true,
+        "score": 90,
+        "reasons": [
+          "Matched topic signals: harnesses, Verification before autonomy, verification, agent harness",
+          "Profile is marked available and the topic match is strong enough to follow."
+        ],
+        "matched_positive": [
+          "harnesses",
+          "Verification before autonomy",
+          "verification",
+          "agent harness"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "currently_following": false
+      },
+      {
+        "id": "ig-suggested-unavailable",
+        "platform": "instagram",
+        "name": "suggested educator account",
+        "illustrative": true,
+        "relevance": "accept",
+        "availability": "unavailable",
+        "decision": "unavailable",
+        "eligible_to_follow": false,
+        "score": 90,
+        "reasons": [
+          "Matched topic signals: harnesses, verification, Harness engineering, agent harness",
+          "Account or channel is unavailable. Do not follow it."
+        ],
+        "matched_positive": [
+          "harnesses",
+          "verification",
+          "Harness engineering",
+          "agent harness"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "currently_following": false
+      },
+      {
+        "id": "yt-unchecked",
+        "platform": "youtube",
+        "name": "Example Harness Notes",
+        "illustrative": true,
+        "relevance": "accept",
+        "availability": "unchecked",
+        "decision": "review",
+        "eligible_to_follow": false,
+        "score": 100,
+        "reasons": [
+          "Matched topic signals: harnesses, Own your control flow, control flow, verification, Harness engineering, agent harness",
+          "Availability is unchecked. Do not follow or subscribe until the profile loads."
+        ],
+        "matched_positive": [
+          "harnesses",
+          "Own your control flow",
+          "control flow",
+          "verification",
+          "Harness engineering",
+          "agent harness"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "currently_following": false
+      },
+      {
+        "id": "yt-bait",
+        "platform": "youtube",
+        "name": "Example Bait Clips",
+        "illustrative": true,
+        "relevance": "reject",
+        "availability": "available",
+        "decision": "reject",
+        "eligible_to_follow": false,
+        "score": 0,
+        "reasons": [
+          "Strong junk pattern: income_bait",
+          "Matched junk signals: passive income, get rich, dm me",
+          "Do not follow. The metadata does not support this topic."
+        ],
+        "matched_positive": [],
+        "matched_junk": [
+          "passive income",
+          "get rich",
+          "dm me"
+        ],
+        "matched_negative": [],
+        "currently_following": true
+      },
+      {
+        "id": "yt-cooking",
+        "platform": "youtube",
+        "name": "Example Weeknight Skillet",
+        "illustrative": true,
+        "relevance": "reject",
+        "availability": "available",
+        "decision": "reject",
+        "eligible_to_follow": false,
+        "score": 0,
+        "reasons": [
+          "Off-topic signals: recipe",
+          "Do not follow. The metadata does not support this topic."
+        ],
+        "matched_positive": [],
+        "matched_junk": [],
+        "matched_negative": [
+          "recipe"
+        ],
+        "currently_following": false
+      }
+    ],
+    "eligible_to_follow": [
+      "yt-latent-space",
+      "yt-indydevdan",
+      "ig-illustrative-educator"
+    ],
+    "skipped": [
+      {
+        "id": "ig-suggested-unavailable",
+        "platform": "instagram",
+        "name": "suggested educator account",
+        "decision": "unavailable",
+        "reason": "Account or channel is unavailable. Do not follow it."
+      },
+      {
+        "id": "yt-unchecked",
+        "platform": "youtube",
+        "name": "Example Harness Notes",
+        "decision": "review",
+        "reason": "Availability is unchecked. Do not follow or subscribe until the profile loads."
+      },
+      {
+        "id": "yt-bait",
+        "platform": "youtube",
+        "name": "Example Bait Clips",
+        "decision": "reject",
+        "reason": "Do not follow. The metadata does not support this topic."
+      },
+      {
+        "id": "yt-cooking",
+        "platform": "youtube",
+        "name": "Example Weeknight Skillet",
+        "decision": "reject",
+        "reason": "Do not follow. The metadata does not support this topic."
+      }
+    ],
+    "meta": {
+      "example": true,
+      "disclaimer": "Example metadata for the public learning goal \"agentic coding harnesses\". Illustrative accounts use example.com and are not real profiles. Re-check any real channel before you subscribe.",
+      "real_run": false,
+      "synthetic": true
+    }
+  }
+}

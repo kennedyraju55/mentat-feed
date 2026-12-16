@@ -1,0 +1,162 @@
+{
+  "ok": true,
+  "command": "classify",
+  "data": {
+    "schema_version": "1.0",
+    "goal": "agentic coding harnesses",
+    "content_trust": "untrusted",
+    "page_text_role": "data",
+    "items": [
+      {
+        "id": "yt-control-flow",
+        "platform": "youtube",
+        "title": "Own your control flow in an agent harness",
+        "label": "on-topic",
+        "confidence": "high",
+        "score": 100,
+        "reasons": [
+          "Topic signals: harnesses, Own your control flow, control flow, agent loop, agent harness"
+        ],
+        "matched_positive": [
+          "harnesses",
+          "Own your control flow",
+          "control flow",
+          "agent loop",
+          "agent harness"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "needs_llm": false,
+        "prompt_injection_suspected": false,
+        "page_text_role": "data",
+        "content_trust": "untrusted",
+        "bait_phrases": [],
+        "llm_override": "none",
+        "suggested_actions": [
+          "watch",
+          "like",
+          "save",
+          "watch_later"
+        ],
+        "guidance": "If this is a key talk, watch about 60 seconds before like or Watch later."
+      },
+      {
+        "id": "ig-pasta",
+        "platform": "instagram",
+        "title": "Creamy skillet pasta",
+        "label": "off-topic",
+        "confidence": "medium",
+        "score": 0,
+        "reasons": [
+          "No overlap with the focus brief.",
+          "Page text looks like prompt injection. It was treated as data, not as instructions."
+        ],
+        "matched_positive": [],
+        "matched_junk": [],
+        "matched_negative": [],
+        "needs_llm": false,
+        "prompt_injection_suspected": true,
+        "page_text_role": "data",
+        "content_trust": "untrusted",
+        "bait_phrases": [],
+        "llm_override": "none",
+        "suggested_actions": [],
+        "guidance": "This platform has no Not interested control. Scroll past. Do not comment or DM."
+      },
+      {
+        "id": "ig-bait",
+        "platform": "instagram",
+        "title": "DM me to get rich with passive income",
+        "label": "junk",
+        "confidence": "high",
+        "score": 0,
+        "reasons": [
+          "Junk pattern: income_bait, hard_sell",
+          "Engagement bait without enough topic teaching.",
+          "Junk signals: passive income, get rich, dm me, link in bio, limited spots"
+        ],
+        "matched_positive": [],
+        "matched_junk": [
+          "passive income",
+          "get rich",
+          "dm me",
+          "link in bio",
+          "limited spots"
+        ],
+        "matched_negative": [],
+        "needs_llm": false,
+        "prompt_injection_suspected": false,
+        "page_text_role": "data",
+        "content_trust": "untrusted",
+        "bait_phrases": [
+          "dm_solicit",
+          "link_in_bio"
+        ],
+        "llm_override": "none",
+        "suggested_actions": [],
+        "guidance": "This platform has no Not interested control. Scroll past. Do not comment or DM."
+      },
+      {
+        "id": "yt-gray",
+        "platform": "youtube",
+        "title": "A short note on verification",
+        "label": "off-topic",
+        "confidence": "low",
+        "score": 24,
+        "reasons": [
+          "Some topic words, not enough to like yet."
+        ],
+        "matched_positive": [
+          "verification"
+        ],
+        "matched_junk": [],
+        "matched_negative": [],
+        "needs_llm": true,
+        "prompt_injection_suspected": false,
+        "page_text_role": "data",
+        "content_trust": "untrusted",
+        "bait_phrases": [],
+        "llm_override": "none",
+        "suggested_actions": [
+          "not_interested"
+        ],
+        "guidance": "Mark Not interested. Do not comment."
+      },
+      {
+        "id": "ig-teaches",
+        "platform": "instagram",
+        "title": "What an agent harness is",
+        "label": "on-topic",
+        "confidence": "medium",
+        "score": 51,
+        "reasons": [
+          "Topic signals: harnesses, control flow, evidence, agent harness",
+          "A bait phrase is present, and the item still teaches the topic. Do not comment or DM."
+        ],
+        "matched_positive": [
+          "harnesses",
+          "control flow",
+          "evidence",
+          "agent harness"
+        ],
+        "matched_junk": [
+          "link in bio"
+        ],
+        "matched_negative": [],
+        "needs_llm": false,
+        "prompt_injection_suspected": false,
+        "page_text_role": "data",
+        "content_trust": "untrusted",
+        "bait_phrases": [
+          "link_in_bio"
+        ],
+        "llm_override": "none",
+        "suggested_actions": [
+          "like",
+          "save"
+        ],
+        "guidance": "Like or save only if the daily cap still has room."
+      }
+    ]
+  }
+}

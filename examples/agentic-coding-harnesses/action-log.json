@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "goal": "agentic coding harnesses",
+  "meta": {
+    "example": true,
+    "synthetic": true,
+    "real_run": false,
+    "disclaimer": "Synthetic example log for the on-topic ratio trend. Not a live account or personal feed."
+  },
+  "entries": [
+    {"seq": 1, "date": "2026-12-15", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d1-a", "label": "on-topic", "item_title": "control flow", "ok": true},
+    {"seq": 2, "date": "2026-12-15", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d1-b", "label": "on-topic", "item_title": "harness engineering", "ok": true},
+    {"seq": 3, "date": "2026-12-15", "platform": "youtube", "action": "not_interested", "kind": "content", "item_id": "d1-c", "label": "off-topic", "item_title": "off-topic video", "ok": true},
+    {"seq": 4, "date": "2026-12-15", "platform": "youtube", "action": "not_interested", "kind": "content", "item_id": "d1-d", "label": "off-topic", "item_title": "off-topic video", "ok": true},
+    {"seq": 5, "date": "2026-12-15", "platform": "youtube", "action": "not_interested", "kind": "content", "item_id": "d1-e", "label": "junk", "item_title": "income bait", "ok": true},
+    {"seq": 6, "date": "2026-12-16", "platform": "youtube", "action": "watch", "kind": "content", "item_id": "d2-a", "label": "on-topic", "item_title": "12-Factor Agents", "key_talk": true, "watched_seconds": 60, "ok": true},
+    {"seq": 7, "date": "2026-12-16", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d2-a", "label": "on-topic", "item_title": "12-Factor Agents", "key_talk": true, "ok": true},
+    {"seq": 8, "date": "2026-12-16", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d2-b", "label": "on-topic", "item_title": "software factory", "ok": true},
+    {"seq": 9, "date": "2026-12-16", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d2-c", "label": "on-topic", "item_title": "verification loop", "ok": true},
+    {"seq": 10, "date": "2026-12-16", "platform": "youtube", "action": "like", "kind": "content", "item_id": "d2-d", "label": "on-topic", "item_title": "context window", "ok": true},
+    {"seq": 11, "date": "2026-12-16", "platform": "youtube", "action": "not_interested", "kind": "content", "item_id": "d2-e", "label": "off-topic", "item_title": "off-topic video", "ok": true}
+  ]
+}

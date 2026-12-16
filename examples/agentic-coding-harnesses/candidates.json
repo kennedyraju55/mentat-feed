@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "example": true,
+    "synthetic": true,
+    "real_run": false,
+    "disclaimer": "Example metadata for the public learning goal \"agentic coding harnesses\". Illustrative accounts use example.com and are not real profiles. Re-check any real channel before you subscribe."
+  },
+  "candidates": [
+    {
+      "id": "yt-latent-space",
+      "platform": "youtube",
+      "name": "Latent Space",
+      "availability": "available",
+      "illustrative": false,
+      "url": "https://www.youtube.com/watch?v=CeOXx-XTYek",
+      "description": "Podcast episodes on harness engineering, coding agents, specs, and review loops.",
+      "recent_titles": [
+        "Extreme Harness Engineering"
+      ]
+    },
+    {
+      "id": "yt-indydevdan",
+      "platform": "youtube",
+      "name": "IndyDevDan",
+      "availability": "available",
+      "illustrative": false,
+      "url": "https://www.youtube.com/watch?v=haUfb1ievTE",
+      "description": "Agentic engineering lessons on the software factory, deterministic gates, and coding-agent workflows.",
+      "recent_titles": [
+        "My Super Simple Software Factory"
+      ]
+    },
+    {
+      "id": "ig-illustrative-educator",
+      "platform": "instagram",
+      "name": "illustrative on-topic educator",
+      "availability": "available",
+      "illustrative": true,
+      "url": "https://example.com/not-a-real-instagram-account",
+      "description": "Short lessons on agent harnesses, verification loops, and software factories.",
+      "recent_titles": [
+        "What an agent harness is",
+        "Verification before autonomy"
+      ]
+    },
+    {
+      "id": "ig-suggested-unavailable",
+      "platform": "instagram",
+      "name": "suggested educator account",
+      "availability": "unavailable",
+      "illustrative": true,
+      "url": "https://example.com/not-a-real-unavailable-account",
+      "description": "Would have been on topic: agent harness and verification loop. The profile does not load.",
+      "recent_titles": [
+        "agent harness engineering"
+      ]
+    },
+    {
+      "id": "yt-unchecked",
+      "platform": "youtube",
+      "name": "Example Harness Notes",
+      "availability": "unchecked",
+      "illustrative": true,
+      "url": "https://example.com/not-a-real-channel",
+      "description": "Notes on agent harness engineering, control flow, and verification.",
+      "recent_titles": [
+        "Own your control flow"
+      ]
+    },
+    {
+      "id": "yt-bait",
+      "platform": "youtube",
+      "name": "Example Bait Clips",
+      "availability": "available",
+      "illustrative": true,
+      "currently_following": true,
+      "url": "https://example.com/not-a-real-bait-channel",
+      "description": "Get rich with passive income. DM me for the course.",
+      "recent_titles": [
+        "Make $10k a month with ChatGPT"
+      ]
+    },
+    {
+      "id": "yt-cooking",
+      "platform": "youtube",
+      "name": "Example Weeknight Skillet",
+      "availability": "available",
+      "illustrative": true,
+      "url": "https://example.com/not-a-real-cooking-channel",
+      "description": "Weeknight cooking.",
+      "recent_titles": [
+        "Creamy skillet pasta recipe"
+      ]
+    }
+  ]
+}

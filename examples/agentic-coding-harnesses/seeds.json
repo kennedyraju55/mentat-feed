@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "example": true,
+    "synthetic": true,
+    "real_run": false,
+    "disclaimer": "Example data for the public learning goal \"agentic coding harnesses\". Not a live account or personal feed."
+  },
+  "resources": [
+    {
+      "id": "twelve-factor-agents",
+      "title": "12-Factor Agents",
+      "creator": "Dex Horthy",
+      "platform": "youtube",
+      "learn_order": 1,
+      "kind": "talk",
+      "why": "The principles underneath a reliable agent: own your prompts, your context, your control flow, and your state. Tools are structured outputs, and a person can still be in the loop.",
+      "urls": [
+        "https://www.youtube.com/watch?v=8kMaTybvDUw",
+        "https://github.com/humanlayer/12-factor-agents",
+        "https://www.humanlayer.com/blog/12-factor-agents"
+      ],
+      "concepts": [
+        {
+          "name": "Own your control flow",
+          "summary": "The loop is ordinary software. The model proposes a step. Your code decides what runs.",
+          "keywords": ["control flow", "agent loop", "deterministic code"]
+        },
+        {
+          "name": "Tools as structured outputs",
+          "summary": "A tool call is structured output that your program chooses how to execute.",
+          "keywords": ["structured output", "tool call"]
+        },
+        {
+          "name": "Own your context",
+          "summary": "What the model sees is the product. Keep the context small and intentional.",
+          "keywords": ["context window", "context engineering"]
+        }
+      ]
+    },
+    {
+      "id": "loops-you-can-trust",
+      "title": "Loops You Can Trust",
+      "creator": "Lauren Tan",
+      "platform": "web",
+      "learn_order": 2,
+      "kind": "talk",
+      "why": "A loop is worth leaving running only when each stage produces evidence and can stop the line. Verify the work before you ask for autonomy.",
+      "urls": [
+        "https://poteto.fyi/en/articles/loops-you-can-trust/",
+        "https://tangentstream.com/v/N2VKc8b88HI/"
+      ],
+      "concepts": [
+        {
+          "name": "Verification before autonomy",
+          "summary": "Evidence and a way to stop matter more than a longer loop.",
+          "keywords": ["verification", "evidence", "eval", "loops you can trust"]
+        }
+      ]
+    },
+    {
+      "id": "software-factory",
+      "title": "My Super Simple Software Factory",
+      "creator": "IndyDevDan",
+      "platform": "youtube",
+      "learn_order": 3,
+      "kind": "talk",
+      "why": "A software factory is deterministic code around agents: workflows, gates, and a record of what ran. Agents plus code, not a bigger prompt.",
+      "urls": [
+        "https://www.youtube.com/watch?v=haUfb1ievTE",
+        "https://github.com/disler/super-simple-software-factory"
+      ],
+      "concepts": [
+        {
+          "name": "Software factory",
+          "summary": "Phases, typed handoffs, and deterministic gates around coding agents.",
+          "keywords": ["software factory", "deterministic gate", "agentic engineering"]
+        }
+      ]
+    },
+    {
+      "id": "extreme-harness-engineering",
+      "title": "Extreme Harness Engineering",
+      "creator": "Latent Space",
+      "platform": "youtube",
+      "learn_order": 4,
+      "kind": "talk",
+      "why": "What harness engineering looks like when a team builds specs, review, and the codebase so agents can carry the loop. Latent Space episode with Ryan Lopopolo.",
+      "urls": [
+        "https://www.youtube.com/watch?v=CeOXx-XTYek",
+        "https://latent.space/p/harness-eng/",
+        "https://openai.com/index/harness-engineering/"
+      ],
+      "concepts": [
+        {
+          "name": "Harness engineering",
+          "summary": "The harness is the system around the model: specs, tools, observability, and review.",
+          "keywords": ["harness engineering", "agent harness", "coding agent"]
+        }
+      ]
+    }
+  ]
+}
